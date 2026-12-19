@@ -305,3 +305,30 @@ original project documentation and development details.
 Emma Petrosyan
 
 Independent Business Analytics Portfolio Project
+
+
+## AI Business Copilot
+
+The project includes an AI-assisted business analytics
+module integrated into an eight-page Streamlit dashboard.
+
+- Verified financial and operational metrics.
+- Analytical guardrails and deterministic calculations.
+- Retention strategy evaluation.
+- Automated management reports.
+- LLM-assisted ranking of approved recommendations.
+
+## Reproducibility and Quality Assurance
+
+- 16 analytical data marts successfully regenerated.
+- 16/16 marts matched the original results within
+  numerical tolerance.
+- 22 automated Copilot tests passed locally.
+- 8/8 dashboard pages passed local integration tests.
+
+The reproducibility test covers Day 04 and Day 05,
+using previously generated Day 01–03 inputs.
+
+Retention campaign results are simulated estimates,
+not observed causal effects or realized profits.
+Buffer and IBM Telco represent separate analytical cases.

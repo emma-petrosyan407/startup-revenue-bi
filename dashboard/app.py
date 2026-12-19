@@ -28,7 +28,7 @@ st.sidebar.caption(
 
 page = st.sidebar.radio(
     "Navigation",
-    [
+    ["AI Business Copilot",
         "Executive Overview",
         "Revenue & Growth",
         "Unit Economics",
@@ -1294,6 +1294,10 @@ elif page == "Retention Strategy":
 # END RETENTION STRATEGY MODULE
 
 # BEGIN METHODOLOGY MODULE
+
+elif page == "AI Business Copilot":
+    from dashboard.copilot_page import render_copilot
+    render_copilot()
 
 elif page == "Methodology":
 
