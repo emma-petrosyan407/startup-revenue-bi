@@ -1296,6 +1296,12 @@ elif page == "Retention Strategy":
 # BEGIN METHODOLOGY MODULE
 
 elif page == "AI Business Copilot":
+    # Cloud import path
+    import sys
+    from pathlib import Path as _ImportPath
+
+    sys.path.insert(0, str(_ImportPath(__file__).resolve().parents[1]))
+
     from dashboard.copilot_page import render_copilot
     render_copilot()
 
