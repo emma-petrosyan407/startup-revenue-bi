@@ -30,11 +30,3 @@ Collected on 2026-12-18 (historical snapshot). One source URL per observation in
 - https://datacatalog.chargebee.com/subscription_mrr_history — example of an industry subscription history schema, not a public customer-level dataset.
 
 No private customer-level Buffer billing or acquisition cost datasets have been verified. Do not claim to measure historical CAC/NRR from the monthly totals. No raw-data redistribution rights beyond reporting the public numeric facts have been assessed; preserve attribution and don't distribute copies of the report content.
-
-## Telco Customer Churn
-
-Source: https://github.com/IBM/telco-customer-churn-on-icp4d
-
-Repository license: Apache-2.0.
-Dataset identity verified using SHA-256.
-The original customer-level dataset is not redistributed.
