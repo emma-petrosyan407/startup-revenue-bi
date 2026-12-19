@@ -8,3 +8,7 @@ __pycache__/
 data/
 *.csv
 *.xlsx
+
+.env
+.env.*
+.streamlit/secrets.toml
